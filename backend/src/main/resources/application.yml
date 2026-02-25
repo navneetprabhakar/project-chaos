@@ -1,0 +1,32 @@
+spring:
+  application:
+    name: chaos-backend
+  ai:
+    openai:
+      base-url: https://api.openai.com
+      api-key: ${OPENAI_API_KEY}
+      chat:
+        options:
+          model: gpt-4.1-nano
+          temperature: 0.7
+    anthropic:
+      base-url: https://api.anthropic.com
+      api-key: ${ANTHROPIC_API_KEY}
+      chat:
+        options:
+          model: claude-sonnet-4-5
+          temperature: 0.8
+    google:
+      genai:
+        api-key: ${GEMINI_API_KEY}
+        chat:
+          options:
+            model: gemini-3-flash-preview
+            temperature: 0.7
+
+chaos:
+  max-messages: 15
+  max-turns: 5
+
+server:
+  port: 8080
